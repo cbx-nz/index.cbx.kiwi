@@ -159,18 +159,13 @@
 {
     "name": "Projects",
     "links": [
-      {
-        "title": "Oxdiepedia",
-        "description": "a wikipedia made for gm_oxdie (coming soon)",
-        "url": "",
-        "displayUrl": "oxdiepedia.cbx.kiwi"
-},
 {
   "title": "NBTF.ca",
   "description": "I own this domain",
   "url": "//nbtf.ca",
   "displayUrl": "nbtf.ca"
-}
+},
+      {"title":"Hawke's Bay Open Broadcasting Company","description":"An idea of an independent news and media agency for Hawke's Bay.","url":"//hbob-co-nz.vercel.app","displayUrl":"hbob-co-nz.vercel.app"}
     ]
 },
 {
