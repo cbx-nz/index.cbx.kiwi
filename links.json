@@ -4,14 +4,8 @@
       "name": "Active Use",
       "links": [
         {
-          "title":"Digital StevePoints 2026",
-          "description":"version 2026.1 of my project 'Digital StevePoints' for my school.",
-          "url": "//aka.cbx.kiwi/sp",
-          "displayUrl": "stevepoints.cbx.kiwi"
-        },
-        {
-          "title":"Main Website",
-            "description": "The website for cbx.nz (Now Available)",
+          "title":"2027+ Main Website",
+            "description": "The website for cbx.nz (Coming Soon)",
             "url": "//www.cbx.kiwi",
             "displayUrl": "www.cbx.kiwi"
         }
@@ -38,10 +32,10 @@
         "name": "Utilities",
         "links": [
           {
-            "title":"Main Website",
-            "description": "The website for cbx.nz",
-            "url": "//www.cbx.kiwi",
-            "displayUrl": "www.cbx.kiwi"
+            "title":"2026 Main Website",
+            "description": "The website for cbx.nz during 2026",
+            "url": "//www.web2.cbx.kiwi",
+            "displayUrl": "www.web2.cbx.kiwi"
           },
           {
             "title":"2LD Directory",
@@ -153,7 +147,13 @@
     "description": "a website for a custom-made allicance - Pacific-Atlantic-Noridic Six Alliance, CANZUK-FI-NL",
     "url": "//pan6.cbx.kiwi",
     "displayUrl": "pan6.cbx.kiwi"
-  }
+  },
+    {
+    "title": "Contact Email",
+    "description": "Contact email for cbx.kiwi",
+    "url": "mailto:dev@cbx.kiwi",
+    "displayUrl": "dev@cbx.kiwi"
+    }
     ]
 },
 {
